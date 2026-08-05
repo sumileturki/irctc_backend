@@ -6,6 +6,10 @@ const { config } = require(".");
 
 const globalForPrisma = global;
 
+// 
+
+// defineDmmfProperty;kdkld
+
 const connectionString = process.env.DATABASE_URL;
 
 const pool = new Pool({
